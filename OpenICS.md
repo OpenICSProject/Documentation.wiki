@@ -5,5 +5,4 @@
 Welcome to the Documentation wiki!
 
 
-![GM Fairfax Assembly Plant]([[File:GM Fairfax Assembly Plant.jpg|GM Fairfax Assembly Plant]])
-
+![GM Farifax](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/GM_Fairfax_Assembly_Plant.jpg/800px-GM_Fairfax_Assembly_Plant.jpg)
